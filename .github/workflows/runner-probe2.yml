@@ -1,0 +1,8 @@
+name: runner-probe2
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: macos-26
+    timeout-minutes: 360
+    steps:
+      - run: uname -a; xcodebuild -version
